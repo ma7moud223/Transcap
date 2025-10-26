@@ -34,7 +34,7 @@ export function RegistrationSection() {
           <Card className="border-2 shadow-2xl">
             <CardHeader className="text-center space-y-2">
               <CardTitle className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                Join InvestoMind
+                Join TransCAP
               </CardTitle>
               <CardDescription className="text-lg">
                 Register now to access exclusive investment opportunities
